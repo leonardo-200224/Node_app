@@ -1,0 +1,9 @@
+body{
+    background: #e2e2e2 ;
+    color: rgb(24, 24, 24);
+}
+.btn{
+    color: black;
+    border: none;
+    padding: 10px;
+}
